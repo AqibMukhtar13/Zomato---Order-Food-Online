@@ -1,0 +1,27 @@
+body {
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.box {
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+  text-align: center;
+}
+
+input {
+  display: block;
+  margin: 10px;
+  padding: 10px;
+}
+
+button {
+  background: #e23744;
+  color: white;
+  padding: 10px;
+  border: none;
+}
